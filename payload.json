@@ -1,0 +1,13 @@
+{
+  "requestContext": {
+    "http": {
+      "method": "GET",
+      "path": "/hello/world"
+    }
+  },
+  "rawPath": "/hello/world",
+  "headers": {},
+  "queryStringParameters": {},
+  "body": "",
+  "isBase64Encoded": false
+}
